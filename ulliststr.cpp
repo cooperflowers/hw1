@@ -138,7 +138,7 @@ void ULListStr::pop_front(){ //similiar implementation as pop_back, only just pe
 
   //still need a case for if the entire item is empty, check for head first = last
   if(head_->first == head_->last){
-    Item* freeUp = head_;     //need to save the node we will be freeing up, so no memory is lost
+    Item* freeUp = head_;     //need to save the node we will be freeing up, no memory is lost
     if(head_->next != NULL){ //tests if it is not the only node in the list
       head_ = head_->next;
       head_->prev = NULL; //removes our route to the pop_fronn node

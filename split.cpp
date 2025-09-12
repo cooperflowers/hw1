@@ -39,7 +39,7 @@ void split(Node*& in, Node*& odds, Node*& evens) //pass by reference on all
 
   in = in->next; //move in forward since this is what we are passing thru recuesive function, this will progressively get it closer to Null // making in null in the end
 
-  INtemp->next = nullptr; //makes intemp only have the single value we want to test
+  INtemp->next = nullptr; //makes Intemp only have the single value we want to test
   
   split(in, odds, evens); //recurse again, this will go until we grab the last value, then it checks from the last value to the first whether it is odd or even
   

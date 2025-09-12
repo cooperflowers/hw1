@@ -48,7 +48,7 @@ int main(int argc, char* argv[])
     print(evens1);
     cout << endl;
 
-    // all even test case
+    // all evens test case
     cout << "all evens" << endl;
     Node e3{6, nullptr};
     Node e2{4, &e3};

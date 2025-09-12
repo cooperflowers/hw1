@@ -80,7 +80,7 @@ int main(int argc, char* argv[]){
   dat.push_back("1");
   dat.push_back("2");
   dat.pop_back(); //leave one
-  dat.pop_back(); //should delete node since its empty
+  dat.pop_back(); //should delete the node since its empty
   std::cout << "deleted popback" << std::endl;
   for (size_t i = 0; i < dat.size(); ++i) {
     std::cout << dat.get(i) << " ";
